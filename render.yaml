@@ -1,0 +1,60 @@
+services:
+  - type: web
+    name: nexora-api
+    runtime: python
+    plan: free
+    autoDeployTrigger: "off"
+    buildCommand: "python -m pip install --only-binary=:all: -r requirements-backend.txt && python -m pip check"
+    startCommand: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log --no-proxy-headers
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.18"
+      - key: APP_ENV
+        value: production
+      - key: VISION_GEMINI_FALLBACK
+        value: "false"
+      - key: PINECONE_INDEX
+        value: nexora-docs-v1
+      - key: SESSION_TTL_HOURS
+        value: "24"
+      - key: MAX_SESSIONS_PER_HOUR
+        value: "60"
+      - key: MAX_SESSIONS_PER_DAY
+        value: "300"
+      - key: MAX_QUICK_PER_HOUR
+        value: "5"
+      - key: MAX_DEEP_PER_HOUR
+        value: "2"
+      - key: MAX_UPLOADS_PER_HOUR
+        value: "2"
+      - key: MAX_RETRIEVALS_PER_HOUR
+        value: "10"
+      - key: MAX_RESEARCH_PER_DAY
+        value: "30"
+      - key: MAX_UPLOADS_PER_DAY
+        value: "10"
+      - key: MAX_RETRIEVALS_PER_DAY
+        value: "60"
+      - key: SHARED_PEER_MULTIPLIER
+        value: "3"
+      - key: MAX_VISION_CALLS
+        value: "10"
+      - key: MAX_INGESTION_VISION_CALLS
+        value: "5"
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "10"
+      - key: MAX_PDF_PAGES
+        value: "30"
+      - key: MAX_CONCURRENT_RESEARCH
+        value: "2"
+      - key: MAX_CONCURRENT_AGENTS
+        value: "2"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: PINECONE_API_KEY
+        sync: false
+      - key: REDIS_ENABLED
+        value: "true"
+      - key: REDIS_URL
+        sync: false

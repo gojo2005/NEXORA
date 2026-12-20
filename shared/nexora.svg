@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <title>NEXORA</title>
+  <rect x="1" y="1" width="94" height="94" rx="24" fill="#0c2729"/>
+  <path fill="#68efbe" d="M18 75V28l13-8v47zm47-47 13-8v47l-13 8z"/>
+  <path fill="#f9faf2" d="M31 20l34 34v21L31 41z"/>
+  <path fill="#ffae68" d="m52 9 3.6 9.4L65 22l-9.4 3.6L52 35l-3.6-9.4L39 22l9.4-3.6z"/>
+</svg>

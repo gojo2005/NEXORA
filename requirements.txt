@@ -1,0 +1,5 @@
+-r requirements-backend.txt
+-r frontend/requirements.txt
+pytest==9.2.0
+pytest-asyncio==1.5.0
+psutil==7.2.2

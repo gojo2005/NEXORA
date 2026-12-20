@@ -1,0 +1,108 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# API keys and environment variables
+.env
+*.env.*
+!.env.example
+secrets.toml
+secrets/
+credentials/
+credentials*.json
+credentials.*
+*credentials.json
+*secret*.json
+service-account*.json
+service_account*.json
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.env
+*.token
+.aws/
+.azure/
+.netrc
+.pypirc
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+*.sql
+
+# User-uploaded and generated data
+/data/
+uploads/
+/reports/
+*.pdf
+
+# Local history, development instructions and generated measurements
+/.local-history/
+/AGENTS.md
+/MIGRATION.md
+/PHASE_*_REPORT.md
+/frontend/screenshots/
+/evaluation/RESULTS.md
+/evaluation/results/
+
+# Model cache
+.cache/
+models/
+
+# Logs
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+tmp/
+tmp????????/
+temp/
+.tmp/
+.cache-*/
+
+# IDE configuration
+.vscode/
+.idea/
+.codex/
+.agents/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

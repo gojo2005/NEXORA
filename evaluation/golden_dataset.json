@@ -1,0 +1,231 @@
+{
+  "documents": {
+    "solar": [
+      "Orion rooftop panels convert sunlight directly into electricity using photovoltaic cells.",
+      "A solar inverter converts the array's direct current into alternating current for the grid.",
+      "Shading even one rooftop module can reduce production across a series string.",
+      "Orion bypass diodes route current around shaded cells to limit losses.",
+      "Orion tilts the panels southward to maximize winter generation at its northern site.",
+      "Tracking motors rotate the solar array to follow the sun during the day.",
+      "Dust on the solar glass blocks incoming light and reduces energy yield.",
+      "The Orion maintenance crew washes panels with reclaimed water every April."
+    ],
+    "wind": [
+      "Zephyr turbines capture moving air with aerodynamic rotor blades.",
+      "A generator converts shaft rotation into electrical power at the Zephyr wind farm.",
+      "Pitch control changes blade angle to regulate wind turbine power.",
+      "Yaw drives turn the nacelle to face the wind direction.",
+      "Zephyr turbines stop automatically above 25 metres per second to avoid storm damage.",
+      "The minimum wind speed for starting generation at Zephyr is 3 metres per second.",
+      "Offshore construction uses subsea cables to deliver power to the coast.",
+      "Zephyr spaces turbines apart to reduce wake turbulence behind each rotor."
+    ],
+    "storage": [
+      "Atlas lithium cells store electrical energy through reversible chemical reactions.",
+      "The Atlas battery management system balances cell voltages during charging.",
+      "High battery temperatures accelerate degradation and shorten operating life.",
+      "Atlas uses liquid cooling to remove heat from battery modules.",
+      "Pumped storage moves water uphill when electricity is abundant.",
+      "During demand peaks stored water flows downhill through turbines to generate electricity.",
+      "Atlas battery capacity is measured in megawatt hours, a unit of energy.",
+      "Atlas discharge power is measured in megawatts and limits instantaneous output."
+    ],
+    "grid": [
+      "The Delta operator calls demand response events to reduce consumption during peaks.",
+      "Participating factories postpone energy intensive tasks in return for credits.",
+      "Delta smart meters send electricity readings every fifteen minutes.",
+      "A two-way communication link lets the utility send price signals to meters.",
+      "The grid frequency falls when demand exceeds electrical supply.",
+      "Delta uses fast battery discharge to restore frequency after a generator outage.",
+      "When renewable production exceeds local transmission capacity Delta orders curtailment.",
+      "A new transmission corridor connects distant wind farms to urban consumers."
+    ],
+    "water": [
+      "Blue Harbor reverse osmosis forces seawater through membranes that reject dissolved salts.",
+      "Energy recovery devices reuse pressure from the concentrated brine stream.",
+      "Blue Harbor screens remove large debris before membrane filtration.",
+      "Activated carbon beds adsorb organic contaminants to improve water taste.",
+      "Ultraviolet lamps inactivate microbes in treated drinking water.",
+      "Residual chlorine protects against microbial growth in distribution pipes.",
+      "Blue Harbor pumps fill elevated tanks overnight when electricity is cheaper.",
+      "Gravity supplies tap pressure from elevated tanks during daytime demand peaks."
+    ],
+    "transit": [
+      "Metro electric buses recover kinetic energy during braking and return it to their batteries.",
+      "Depot chargers replenish Metro buses between midnight and dawn at lower tariffs.",
+      "The Metro dispatch system tracks bus positions using satellite navigation.",
+      "Live arrival estimates combine vehicle locations with historical travel times.",
+      "Priority signals extend green lights for late buses at intersections.",
+      "Dedicated lanes let Metro buses bypass queues of private cars.",
+      "Metro added shaded shelters to protect passengers from summer heat.",
+      "Solar panels on bus shelters supply electricity to passenger information displays."
+    ]
+  },
+  "queries": [
+    {
+      "question": "How does Orion produce grid-ready power from sunlight?",
+      "relevant": [
+        "solar1",
+        "solar2"
+      ]
+    },
+    {
+      "question": "What happens when a panel is in shadow and how is the impact reduced?",
+      "relevant": [
+        "solar3",
+        "solar4"
+      ]
+    },
+    {
+      "question": "Which two approaches orient solar equipment to capture more light?",
+      "relevant": [
+        "solar5",
+        "solar6"
+      ]
+    },
+    {
+      "question": "What blocks light on Orion glass and when is it cleaned?",
+      "relevant": [
+        "solar7",
+        "solar8"
+      ]
+    },
+    {
+      "question": "How does Zephyr turn airflow into electricity?",
+      "relevant": [
+        "wind1",
+        "wind2"
+      ]
+    },
+    {
+      "question": "Which mechanisms adjust the orientation of the blades and nacelle?",
+      "relevant": [
+        "wind3",
+        "wind4"
+      ]
+    },
+    {
+      "question": "What are the lower and upper operating speed thresholds at Zephyr?",
+      "relevant": [
+        "wind5",
+        "wind6"
+      ]
+    },
+    {
+      "question": "Why avoid clustering wind turbines too closely?",
+      "relevant": [
+        "wind8"
+      ]
+    },
+    {
+      "question": "How does Atlas keep charging voltages even?",
+      "relevant": [
+        "storage2"
+      ]
+    },
+    {
+      "question": "Why is heat harmful to Atlas cells and how is it removed?",
+      "relevant": [
+        "storage3",
+        "storage4"
+      ]
+    },
+    {
+      "question": "How is excess electricity banked using elevation and released later?",
+      "relevant": [
+        "storage5",
+        "storage6"
+      ]
+    },
+    {
+      "question": "Which units distinguish the amount stored from the rate of discharge?",
+      "relevant": [
+        "storage7",
+        "storage8"
+      ]
+    },
+    {
+      "question": "What incentive do factories get for shifting loads at busy times?",
+      "relevant": [
+        "grid1",
+        "grid2"
+      ]
+    },
+    {
+      "question": "How often are Delta readings transmitted and how are prices sent back?",
+      "relevant": [
+        "grid3",
+        "grid4"
+      ]
+    },
+    {
+      "question": "What happens to grid frequency during a shortfall and how does Delta respond?",
+      "relevant": [
+        "grid5",
+        "grid6"
+      ]
+    },
+    {
+      "question": "Why would Delta restrict renewable output?",
+      "relevant": [
+        "grid7"
+      ]
+    },
+    {
+      "question": "How does Blue Harbor remove salt and save pressure energy?",
+      "relevant": [
+        "water1",
+        "water2"
+      ]
+    },
+    {
+      "question": "Which processes remove large objects and improve drinking water flavor?",
+      "relevant": [
+        "water3",
+        "water4"
+      ]
+    },
+    {
+      "question": "What controls microbes at treatment and inside delivery pipes?",
+      "relevant": [
+        "water5",
+        "water6"
+      ]
+    },
+    {
+      "question": "How do tanks provide daytime pressure without running pumps at peak prices?",
+      "relevant": [
+        "water7",
+        "water8"
+      ]
+    },
+    {
+      "question": "Which two methods put charge back into Metro vehicles?",
+      "relevant": [
+        "transit1",
+        "transit2"
+      ]
+    },
+    {
+      "question": "How does Metro locate vehicles and forecast when they will arrive?",
+      "relevant": [
+        "transit3",
+        "transit4"
+      ]
+    },
+    {
+      "question": "How can public transport get through congested roads and junctions faster?",
+      "relevant": [
+        "transit5",
+        "transit6"
+      ]
+    },
+    {
+      "question": "Which water utility and public transport operations use cheaper overnight energy?",
+      "relevant": [
+        "water7",
+        "transit2"
+      ]
+    }
+  ]
+}

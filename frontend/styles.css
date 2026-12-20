@@ -1,0 +1,66 @@
+/* Custom elements and stable, explicitly keyed Streamlit containers. */
+.nx-brand, .nx-header, .nx-kpis, .nx-task, .nx-source, .nx-blank, .nx-state, .nx-workflow {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.nx-brand {display:flex; gap:13px; align-items:center; margin:0 0 24px}
+.nx-brand b {font-size:22px;letter-spacing:.18em;line-height:1.3}
+.nx-brand small {display:block;color:#b4cbc5;font-size:12px}
+.nx-label,.nx-header small {display:block;color:#ffb477;letter-spacing:.15em;font-size:11px;font-weight:700;text-transform:uppercase}
+.nx-label {color:#a5bdb8;margin:14px 0 4px}
+.nx-header {position:relative;padding:8px 0 18px;isolation:isolate}
+.nx-header h1 {font-size:clamp(1.95rem,3.6vw,2.8rem);line-height:1.16;letter-spacing:-.045em;margin:9px 0;padding:0;font-weight:660}
+.nx-header p,.nx-blank p {color:#b9ccc8;margin:0;font-size:.97rem;line-height:1.6}
+.nx-header small {color:#70edc2}
+.nx-header::after {content:"";position:absolute;inset:-20px 0 0 auto;width:35%;z-index:-1;
+ background:radial-gradient(#ff995755 1px, transparent 1.5px) 0 0/14px 14px,radial-gradient(ellipse at 75%,#22d3a123,transparent 70%);
+ mask-image:linear-gradient(90deg,transparent,black)}
+.nx-state {color:#cfe2dc;display:flex;align-items:center;gap:10px;font-size:14px}
+.nx-state i,.nx-task i {width:8px;height:8px;display:inline-block;border-radius:50%;background:currentColor;box-shadow:0 0 0 4px #94a3b815}
+.nx-completed,.nx-online {color:#34d399}
+.nx-partial,.nx-pending {color:#fbbf24}
+.nx-failed,.nx-offline {color:#f87171}
+.nx-planned {color:#a5b4cf}
+.nx-running {color:#67e5b7}
+.st-key-nav a {padding:12px 15px;border-radius:10px;min-height:46px}
+.st-key-nav a[aria-current="page"],.st-key-nav a[aria-current="true"] {background:#204b43;color:#c0ffe5}
+.st-key-composer,.st-key-panel,.st-key-summary {background:#102324;border-radius:18px}
+.st-key-composer {background:linear-gradient(130deg,#1e3633,#102222 70%);border:1px solid #46786a;box-shadow:0 12px 50px #03081526}
+.st-key-composer:focus-within {border-color:#60edbc}
+.st-key-composer textarea {font-size:1.12rem;line-height:1.6}
+.st-key-depth button[aria-checked=true],.st-key-report_filter button[aria-checked=true] {
+ color:#fff3e2 !important;background:#61361f !important;border-color:#fda45c !important}
+.st-key-reading [role=tab][aria-selected=true],
+.st-key-collection [role=tab][aria-selected=true] {color:#ffb777 !important}
+.nx-mark {position:absolute;right:6%;top:10px;width:86px;height:86px}
+@media(max-width:1230px){.nx-mark {display:none}}
+.nx-kpis {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px;margin:4px 0 12px}
+.nx-kpis article,.nx-source,.nx-task {background:#102324;border:1px solid #284641;border-radius:15px;padding:18px}
+.nx-kpis article {position:relative;overflow:hidden}
+.nx-kpis article::before {content:"";position:absolute;top:0;left:19px;width:34px;height:3px;background:#ff9957;border-radius:4px}
+.nx-kpis article:nth-child(even)::before {background:#67e5b7}
+.nx-kpis span,.nx-task small,.nx-source small,.nx-workflow small {display:block;color:#b4cbc5;font-size:13px;line-height:1.6}
+.nx-kpis b {font-size:28px;font-weight:640;letter-spacing:-.035em;display:block;margin-top:6px}
+.nx-blank {background:linear-gradient(115deg,#182f2d,#0e2123);border:1px solid #35534b;
+ padding:30px;border-radius:18px;margin:4px 0}
+.nx-blank strong {display:block;font-size:1.18rem;margin:0 0 7px}
+.nx-source,.nx-task {margin:6px 0;line-height:1.5}
+.nx-source strong {display:block;margin:8px 0}
+.nx-source a {color:#70edc2}
+.nx-source b {color:#ffb777}
+.nx-task {padding:14px;background:#172c2c;font-size:14px}
+.nx-task header {display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.nx-task p {margin:4px 0;font-size:14px}
+.nx-workflow {margin:12px 0 0 9px;border-left:1px solid #476a5f}
+.nx-workflow div {padding:0 0 23px 24px;position:relative}
+.nx-workflow div:last-child {padding-bottom:5px}
+.nx-workflow div::before {content:"";width:11px;height:11px;position:absolute;left:-6px;top:6px;background:#fda45c;
+ border-radius:50%;box-shadow:0 0 0 5px #213833}
+.nx-workflow div:nth-child(2)::before {background:#67e5b7}
+.nx-workflow b {font-size:15px}
+@media(max-width:720px){
+ .nx-header::after {display:none}
+ .nx-blank {padding:19px}
+ .nx-kpis {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nx-kpis article {padding:14px}
+}

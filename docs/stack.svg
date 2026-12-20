@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="458" height="24" viewBox="0 0 458 24" role="img" aria-labelledby="title">
+  <title id="title">Python 3.11 · Orchestration with LangGraph · Streaming over SSE</title>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#f9faf2">
+    <rect width="108" height="24" rx="5" fill="#143436"/>
+    <path d="M61 0h42q5 0 5 5v14q0 5-5 5H61z" fill="#68efbe"/>
+    <text x="31" y="16">Python</text>
+    <text x="84" y="16" fill="#0c2729">3.11</text>
+    <rect x="116" width="195" height="24" rx="5" fill="#143436"/>
+    <path d="M221 0h85q5 0 5 5v14q0 5-5 5h-85z" fill="#68efbe"/>
+    <text x="168" y="16">Orchestration</text>
+    <text x="266" y="16" fill="#0c2729">LangGraph</text>
+    <rect x="319" width="139" height="24" rx="5" fill="#143436"/>
+    <path d="M405 0h48q5 0 5 5v14q0 5-5 5h-48z" fill="#ffae68"/>
+    <text x="362" y="16">Streaming</text>
+    <text x="431" y="16" fill="#0c2729">SSE</text>
+  </g>
+</svg>
