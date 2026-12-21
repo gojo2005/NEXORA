@@ -4,6 +4,8 @@
 
 # NEXORA
 
+[Live Demo](https://nexora-frontend-3d0u.onrender.com/)
+
 ### Cloud-Native Multi-Agent Research with Hybrid Retrieval and Multimodal PDF Analysis
 
 NEXORA is a research application that combines web search, academic literature, and uploaded PDFs into cited reports. Ask a question, watch progress and findings stream in, then revisit the result or export it as PDF or Markdown.
@@ -108,7 +110,7 @@ Upstash Redis supports research-response caching, query embedding and retrieval 
 | PDF processing | PyMuPDF |
 | Vision | Groq Vision, free-only OpenRouter fallback, optional Gemini |
 | Cache and metadata | Upstash Redis, SQLite |
-| Deployment targets | Render Free (backend), Streamlit Community Cloud (frontend) |
+| Deployment | Render Free for the FastAPI backend and Streamlit frontend, hosted as separate web services |
 
 ## Validation and Limitations
 
@@ -124,7 +126,7 @@ Upstash Redis supports research-response caching, query embedding and retrieval 
 
 - A broad multi-paper comparison returned no academic results, so broad academic discovery remains a limitation.
 - OpenRouter's free fallback returned HTTP 503 and 429 during testing. Gemini remained disabled.
-- Deployment is pending. Render Free's ephemeral storage can lose local SQLite data and uploaded files.
+- NEXORA is deployed on Render Free. The first visit after inactivity may take longer while the services wake up. Spin-downs, restarts, and redeploys can erase local SQLite data and uploaded PDFs, so download any reports you want to keep.
 
 ## Screenshots
 
